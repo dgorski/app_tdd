@@ -1170,7 +1170,7 @@ static void tdd_send_message(struct tdd_info *ti, const char *message)
 
 	msglen = strlen(message);
 	if (msglen > sizeof(buf) - 1) {
-		ast_log(AST_LOG_WARNING, "TddTx: length exceeds %lu, message will be truncated.", sizeof(buf) - 1);
+		ast_log(AST_LOG_WARNING, "TddTx: length exceeds %zu, message will be truncated.", sizeof(buf) - 1);
 	}
 
 	/* decode escapes */
